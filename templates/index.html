@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Calculator (IE compatible)</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+</head>
+<body>
+    <div class="calc">
+        <h1>Calculator</h1>
+        <div class="row">
+            <input id="a" type="text" value="0">
+            <select id="op">
+                <option value="+">+</option>
+                <option value="-">-</option>
+                <option value="*">*</option>
+                <option value="/">/</option>
+                <option value="^">^</option>
+            </select>
+            <input id="b" type="text" value="0">
+            <button id="go">=</button>
+        </div>
+        <div id="result" class="result">Result: —</div>
+    </div>
+    <script src="/static/main.js"></script>
+</body>
+</html>
